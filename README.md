@@ -1,6 +1,13 @@
-<a href="https://alquran.cloud/"><img src="icon.png" align="right" width="120" alt="Al Quran Cloud"></a>
-
-# Al Quran Cloud for Home Assistant
+<div align="center">
+  <a href="https://alquran.cloud/"><img src="icon.png" width="120" alt="Al Quran Cloud"></a>
+  <h1>Al Quran Cloud for Home Assistant</h1>
+  <p>
+    <a href="https://github.com/hacs/integration"><img src="https://img.shields.io/badge/HACS-Default-41BDF5.svg?style=for-the-badge" alt="HACS Default"></a>
+    <a href="https://github.com/modestpharaoh/hass-alquran-cloud/releases"><img src="https://img.shields.io/github/v/release/modestpharaoh/hass-alquran-cloud?style=for-the-badge" alt="GitHub Release"></a>
+    <a href="LICENSE"><img src="https://img.shields.io/github/license/modestpharaoh/hass-alquran-cloud?style=for-the-badge" alt="License"></a>
+    <a href="https://buymeacoffee.com/modestpharaoh"><img src="https://img.shields.io/badge/Buy%20Me%20A%20Coffee-support-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black" alt="Buy Me A Coffee"></a>
+  </p>
+</div>
 
 Put the passage you are working on onto a speaker or the living-room TV, then get on with the rest of the day. Pick a surah or a few ayahs, set how many times they repeat, and let Home Assistant start that recitation when you cook, drive, review homework, or sit with a child who is memorizing. The same passage can loop, or a full surah can move on by itself. A speaker plays one joined recording. The TV page opens on an LG webOS set, a Samsung TV, or an Android TV added with the Android Debug Bridge integration, and that page shows the ayah. This does not quiz anyone or keep a memorization score. It keeps the recitation playing on the device you already use.
 
@@ -87,7 +94,9 @@ For a TV, set `webapp: true` and target an LG webOS set, a Samsung TV, or an And
 1. Open **HACS → Integrations → ⋮ → Custom repositories**.
 2. Add `https://github.com/modestpharaoh/hass-alquran-cloud` as category **Integration**.
 3. Install **Al Quran Cloud** and restart Home Assistant.
-4. Go to **Settings → Devices & services → Add integration → Al Quran Cloud**.
+4. Click the button below or go to **Settings → Devices & services → Add integration → Al Quran Cloud**:
+
+<a href="https://my.home-assistant.io/redirect/config_flow_start/?domain=alquran_cloud"><img src="https://my.home-assistant.io/badges/config_flow_start.svg" alt="Open your Home Assistant instance and start setting up a new integration."></a>
 
 ### Copy the folder
 
@@ -261,6 +270,12 @@ npm install
 ```
 
 `requirements-dev.txt` installs `pytest`, `pytest-asyncio`, `aiohttp`, and `voluptuous`. `npm install` installs the esbuild used to check the TV page’s Chrome 53 scripts. No Home Assistant install is required.
+
+## Support My Work
+
+If you find this integration useful, you can support my work here:
+
+[![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20A%20Coffee-modestpharaoh-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/modestpharaoh)
 
 ## Attribution
 
